@@ -1,0 +1,11 @@
+# The organisers' sheets and the IggyTop release: fetched or placed by hand,
+# never redistributed from here. See 00_fetch_inputs.py.
+/inputs/
+# Intermediates and the two sheets themselves: regenerate them.
+/work/
+/out/
+.venv/
+__pycache__/
+
+# scratch from the (unshipped) verification harness
+_check_*

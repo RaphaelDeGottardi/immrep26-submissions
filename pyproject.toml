@@ -1,0 +1,22 @@
+[project]
+name = "immrep26-submissions"
+version = "1.0.0"
+description = "Reproduction of the two IMMREP26 prediction sheets"
+readme = "README.md"
+requires-python = ">=3.13"
+# Pinned exactly, not loosely. The sheets are reproduced to the last decimal
+# only against these versions; scirpy in particular owns the TCRdist
+# implementation the C family is built on.
+dependencies = [
+    "pandas==3.0.6",
+    "numpy==2.5.3",
+    "scipy==1.18.1",
+    "scikit-learn==1.9.1",
+    "scirpy==0.25.1",
+    "anndata==0.13.4",
+    "awkward==2.14.0",
+    "tidytcells==2.2.1",
+]
+
+[tool.uv]
+package = false
